@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Priyadarshani Vivek Mhase - Personal Website</title>
+    <style>
+        body {
+            background-color: pink;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px gray;
+        }
+
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid hotpink;
+        }
+
+        h1 {
+            color: deeppink;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .info {
+            margin-top: 20px;
+            text-align: left;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <img src="myphoto.jpg" alt="Priyadarshani Photo">
+        
+        <h1>Priyadarshani Vivek Mhase</h1>
+        <p><b>Student | Web Developer | Creative Thinker</b></p>
+
+        <div class="info">
+            <p><b>City:</b> Shirdi, India</p>
+            <p><b>Email:</b> yourmail@gmail.com</p>
+            <p><b>Skills:</b> HTML, CSS, C Programming, JavaScript</p>
+            <p><b>Hobbies:</b> Coding, Designing, Reading, Music</p>
+        </div>
+    </div>
+
+</body>
+</html>
